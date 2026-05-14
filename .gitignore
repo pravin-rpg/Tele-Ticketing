@@ -1,0 +1,23 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Backend build artifacts
+Backend/tele-ticketing-backend/target/
+Backend/tele-ticketing-backend/*.log
+Backend/tele-ticketing-backend/*.log.*.gz
+
+# Backend secrets — never commit real properties
+Backend/tele-ticketing-backend/src/main/resources/application.properties
+
+# Frontend
+Frontend/tele-ticketing-frontend/node_modules/
+Frontend/tele-ticketing-frontend/dist/
+Frontend/tele-ticketing-frontend/.env
+Frontend/tele-ticketing-frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
